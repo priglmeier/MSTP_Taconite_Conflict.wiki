@@ -5,6 +5,7 @@ MSTP_Taconite_Conflict uses a lot of AI and scripting to create units and squads
 
 ### Mods
 No mods are required.
+The scenario should automatically increase the budgets for AI, etc. 
 
 You can use the Disable Game Master Budgets mod by the CEO of Bacon to easily fix budget issues and to allow the AI to properly spawn in the game.
 Note - The scenario will work without this, but if you commonly use GM Tools, the budgets may be exceeded and so even with GM mode you will not be able to place additional military tents or vehicles.
