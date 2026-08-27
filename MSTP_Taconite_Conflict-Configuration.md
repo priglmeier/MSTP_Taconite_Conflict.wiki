@@ -1,7 +1,7 @@
 ### How to Configure your Server for MSTP_Taconite_Conflict
 
 ### Info
-MSTP_Taconite_Conflict uses a lot of AI and scripting to create units and squads at AOs, FOBs, Vehicles and Checkpoints.
+MSTP_Taconite_Conflict uses AI and scripting to create units and squads at AOs, FOBs, Vehicles and Checkpoints.
 
 ### Mods
 No mods are required.
