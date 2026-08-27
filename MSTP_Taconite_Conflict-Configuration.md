@@ -9,6 +9,8 @@ No mods are required.
 You can use the Disable Game Master Budgets mod by the CEO of Bacon to easily fix budget issues and to allow the AI to properly spawn in the game.
 Note - The scenario will work without this, but if you commonly use GM Tools, the budgets may be exceeded and so even with GM mode you will not be able to place additional military tents or vehicles.
 
+https://reforger.armaplatform.com/workshop/5F2944B7474F043F-DisableGameMasterBudgets
+
 ### Server Config
 Verify that your server.json has the AILimit set to -1 (unlimited)
 
