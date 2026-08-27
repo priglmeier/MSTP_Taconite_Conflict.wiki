@@ -1,4 +1,4 @@
-# How to Configure your Server for MSTP_Taconite_Conflict
+### How to Configure your Server for MSTP_Taconite_Conflict
 
 ### Info
 MSTP_Taconite_Conflict uses a lot of AI and scripting to create units and squads at AOs, FOBs and Checkpoints.
