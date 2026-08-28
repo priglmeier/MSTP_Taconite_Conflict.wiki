@@ -1,7 +1,5 @@
 Welcome to the MSTP_Taconite_Conflict wiki!
 
-This is the wiki for the Conflict scenario for MSTP_Taconite.
-
 Steel is the currency of wars and the Iron Range produces the taconite that makes armor and weapons.
 This project is the culmination of 900+ hours and months of work.
 It is based on a land filled with dense forests, beautiful lakes, and the largest Iron Ore mines in North America. 
